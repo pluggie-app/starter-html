@@ -10,6 +10,10 @@
   },
   "scripts": {
     "build": "node scripts/check.mjs",
-    "check": "npm run build"
+    "lint": "oxlint --deny-warnings",
+    "check": "npm run lint && npm run build"
+  },
+  "devDependencies": {
+    "oxlint": "1.99.0"
   }
 }
