@@ -1,4 +1,4 @@
-# {{name}}
+# starter-html
 
 A plain HTML and JavaScript app on Pluggie: no framework and no bundler. This is the skeleton of the
 `html` kit: the collections, the environment sample and a build that checks the folder. The client
@@ -16,3 +16,7 @@ and sign-in arrive with `@pluggie/sdk`; this README changes then.
 ## API reference
 
 On your Pluggie site (`https://pluggie.app`, or your own origin): [`/docs/api`](https://pluggie.app/docs/api) and `/docs/api/<service id>`; OpenAPI at `/api-reference/openapi/all.json`; Postman at `/api-reference/postman/all.postman_collection.json` with `/api-reference/postman/pluggie.postman_environment.json` (set `baseUrl` and `token` to your own).
+
+## License
+
+MIT
